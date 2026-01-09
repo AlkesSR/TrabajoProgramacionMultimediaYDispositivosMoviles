@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Conversor DAM</string>
+    <string name="ayuda_input">0</string>
+    <string name="texto_calcular">HACER CÁLCULO</string>
+    <string name="texto_borrar">BORRAR</string>
+    <string name="texto_guardar">GUARDAR</string>
+    <string name="texto_mostrar">VER</string>
+    <string name="opcion_longitud">M ➔ KM</string>
+    <string name="opcion_peso">G ➔ KG</string>
+    <string name="opcion_temperatura">ºC ➔ ºF</string>
+    <string name="titulo_seccion">TIPO DE CONVERSIÓN</string>
+</resources>

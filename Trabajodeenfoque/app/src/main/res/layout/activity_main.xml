@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F0F0F0"
+    android:weightSum="10">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="4"
+        android:orientation="vertical"
+        android:gravity="bottom|end"
+        android:padding="20dp"
+        android:background="#FFFFFF">
+
+        <EditText
+            android:id="@+id/caja_numero"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:gravity="end"
+            android:hint="0"
+            android:inputType="numberDecimal"
+            android:textSize="70sp" />
+
+        <TextView
+            android:id="@+id/etiqueta_resultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:text="Resultado"
+            android:textColor="#2E7D32"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="6"
+        android:orientation="vertical"
+        android:padding="15dp">
+
+        <RadioGroup
+            android:id="@+id/grupo_unidades"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+            <RadioButton android:id="@+id/rb_metros" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="M-KM" />
+            <RadioButton android:id="@+id/rb_gramos" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="G-KG" />
+            <RadioButton android:id="@+id/rb_celsius" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="C-F" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btn_hacer_calculo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="5dp"
+            android:text="@string/texto_calcular" />
+
+        <Button
+            android:id="@+id/btn_limpiar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/texto_borrar" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:id="@+id/btn_guardar_local" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="GUARDAR" />
+            <Button android:id="@+id/btn_recuperar_dato" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="VER" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Últimos guardados:"
+            android:layout_marginTop="5dp"
+            android:textStyle="italic" />
+
+        <LinearLayout
+            android:id="@+id/contenedor_historial"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+    </LinearLayout>
+</LinearLayout>
